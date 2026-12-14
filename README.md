@@ -15,7 +15,7 @@ Levi TV 是一款运行在 Android TV / 电视盒子上的视频聚合应用，�
 
 最新版本 APK 请在 [Releases](https://github.com/yanliwei23/Levi-TV/releases) 页面下载。
 
-> 文件名格式：`Levi TV（YYMMDD）.apk`，例如 `Levi TV（261214）.apk`。
+> 文件名格式：`Levi-TV-YYMMDD.apk`，例如 `Levi-TV-261214.apk`。
 > 每次更新都会带当天日期，便于区分版本。
 
 ## 安装方法
@@ -25,7 +25,7 @@ Levi TV 是一款运行在 Android TV / 电视盒子上的视频聚合应用，�
 3. 或通过 ADB 安装：
 
 ```bash
-adb install "Levi TV（261214）.apk"
+adb install Levi-TV-261214.apk
 ```
 
 > ⚠️ 若设备上已安装过原版 TVBox（签名不同），请先卸载原版，否则会因签名冲突导致安装失败。
