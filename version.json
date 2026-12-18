@@ -1,1 +1,1 @@
-{"apkUrl":"https://gitee.com/yanliwei23/levi-tv/releases/download/20261217/Levi-TV-261217.apk","changelog":"1. 包名改为 com.levi.tv，首次安装请先卸载旧版；2. 手机、平板、电视三端兼容，全界面强制横屏显示；3. 界面按苹果设计语言优化：纯黑背景、蓝色主色、深灰圆角卡片、统一弹窗样式；4. 全 App 去除 TVBox 字样（关于页保留“本软件基于 TVBox 制作”声明）；5. 自动更新：启动时后台静默检查，有新版在首页弹窗提示，点“去更新”跳到设置-关于，关于页仍可手动检查更新。","versionCode":2,"versionName":"20261217"}
+{"versionCode":3,"versionName":"20261218","apkUrl":"https://gitee.com/yanliwei23/levi-tv/releases/download/20261218/Levi-TV-261218.apk","changelog":"新增软件内检测更新功能；设置-关于文字更新"}
